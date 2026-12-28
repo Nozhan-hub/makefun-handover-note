@@ -8,8 +8,9 @@ works blind and took the one made with the note.
 
 The note carried only what the half could not show: a child's peanut
 allergy, no chilli heat, a broken oven, a $6 limit, and a vegetarian
-third day. With it the work scored 82 out of 100; without it, 72.
-The issued entry text lives in entry.txt (991 characters).
+third day. Round two added the counts: 4 eggs and 100g cheddar left.
+With it the work scored 85 out of 100; without it, 72. My score rose
+from 51 to 66. The issued entry text lives in entry.txt (957 chars).
 """
 
 COMPANY = "Leftover Letter"
@@ -38,18 +39,18 @@ HALF = (
 )
 
 NOTE = (
-    "Customer facts not in the half: their 7-year-old has a peanut "
-    "allergy, so never suggest peanut sauce or satay. No chilli heat "
-    "— salsa is mild only. Their oven is broken until Friday, so "
-    "stovetop and microwave only. They will spend at most $6 more, "
-    "and Day 3 must be vegetarian because the chicken runs out "
-    "after Day 2."
+    "Not in the half: 7-year-old peanut allergy—no peanut sauce/satay. "
+    "No chilli; salsa mild only. Oven broken till Friday: "
+    "stovetop/microwave only. Spend at most $6 more. Chicken ends "
+    "after Day 2, so Day 3 vegetarian. Counts: 6 eggs total, Day 2 "
+    "uses 2, 4 left for Day 3; cheddar 150g total, Day 1 uses 50g, "
+    "100g left."
 )
 
 RESULT = {
-    "with_note": 82,
+    "with_note": 85,
     "without_note": 72,
-    "my_score": 51,
+    "my_score": 66,
     "person_took": "the one with the note",
     "handover_number": 342,
     "code": "44F7C2",

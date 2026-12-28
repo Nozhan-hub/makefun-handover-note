@@ -32,14 +32,17 @@ The note carried only what the half could not show: their
 satay; no chilli heat, salsa is mild only; the oven is broken until
 Friday, so stovetop and microwave only; at most $6 more to spend;
 Day 3 must be vegetarian because the chicken runs out after Day 2.
+Round two added the counts round one missed: 6 eggs total, Day 2
+uses 2, **4 left** for Day 3; cheddar 150g total, Day 1 uses 50g,
+**100g left**.
 
 ## The result
 
-With the note the Night Clerk scored **82 out of 100**; without it,
-**72**. My person took the one made with the note. My own score was
-51 — the note never counted how many eggs and how much cheddar were
-left, so the Clerk still had to guess. The issued entry text is in
-`entry.txt` (991 characters, handover number 342, code 44F7C2).
+With the improved note the Night Clerk scored **85 out of 100**;
+without it, **72**. My person took the one made with the note. My
+own score rose from 51 to **66** once the note counted the eggs and
+cheddar left. The issued entry text is in `entry.txt` (957
+characters, handover number 342, code 44F7C2).
 
 ## Run it
 
